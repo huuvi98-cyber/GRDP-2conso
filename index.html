@@ -185,8 +185,8 @@
         text-transform: uppercase;
         font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
         font-weight: 700;
-        letter-spacing: 0.08em;
-        word-spacing: 0.14em;
+        letter-spacing: 0.058em;
+        word-spacing: 0.105em;
         line-height: 1.65 !important;
         font-kerning: none;
       }
@@ -413,7 +413,7 @@
       <!-- =================================================================== -->
       <!-- HERO SECTION: EDITORIAL BROADSHEET LEAD & 4-COLUMN KPI STRIP        -->
       <!-- =================================================================== -->
-      <section id="tong-quan" class="pt-8 pb-12 md:pt-12 md:pb-16 border-b border-hairline overflow-x-clip">
+      <section id="tong-quan" class="pt-8 pb-0 md:pt-12 overflow-x-clip">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <!-- Centered Editorial Lead Paragraph -->
           <div class="max-w-4xl mx-auto">
@@ -466,52 +466,55 @@
             </figcaption>
           </figure>
 
-          <!-- Full-Width 4-Column Animated Hero KPI Strip -->
+        </div>
+
+        <!-- Full-Width Crimson Red 4-Column Animated Hero KPI Strip -->
+        <div class="w-full mt-12 bg-gradient-to-r from-[#9E1620] via-[#B91C26] to-[#9E1620] text-white py-10 sm:py-12">
           <div
-            class="mt-10 pt-8 border-t border-hairline grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-0 lg:divide-x lg:divide-hairline"
+            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-0 lg:divide-x lg:divide-white/25"
           >
             <!-- KPI 1 -->
             <div class="lg:pr-7">
-              <p class="text-xs font-medium text-muted mb-1.5">GRDP năm 2026 ước tăng</p>
-              <div class="font-mono text-3xl sm:text-4xl font-semibold text-crimson tabular-nums">
+              <p class="text-xs font-medium text-white/90 mb-1.5">GRDP năm 2026 ước tăng</p>
+              <div class="font-mono text-3xl sm:text-4xl font-bold text-[#FFE066] tabular-nums">
                 <span class="count-up" data-target="10.12" data-decimals="2" data-suffix="%">10,12%</span>
               </div>
-              <p class="text-xs text-graphite mt-2 leading-relaxed">
-                Nếu loại trừ dầu khí ước tăng <span class="font-semibold tabular-nums">10,20%</span>
+              <p class="text-xs text-white/85 mt-2 leading-relaxed">
+                Nếu loại trừ dầu khí ước tăng <span class="font-semibold text-[#FFE066] tabular-nums">10,20%</span>
               </p>
             </div>
 
             <!-- KPI 2 -->
             <div class="lg:px-7">
-              <p class="text-xs font-medium text-muted mb-1.5">Thu ngân sách trên địa bàn</p>
-              <div class="font-mono text-3xl sm:text-4xl font-semibold text-ink tabular-nums">
+              <p class="text-xs font-medium text-white/90 mb-1.5">Thu ngân sách trên địa bàn</p>
+              <div class="font-mono text-3xl sm:text-4xl font-bold text-white tabular-nums">
                 <span class="count-up" data-target="1000109" data-decimals="0">1.000.109</span>
               </div>
-              <p class="text-xs text-graphite mt-2 leading-relaxed">
-                tỷ đồng · Vượt <span class="font-semibold tabular-nums">24,5%</span> dự toán Trung ương giao
+              <p class="text-xs text-white/85 mt-2 leading-relaxed">
+                tỷ đồng · Vượt <span class="font-semibold text-[#FFD166] tabular-nums">24,5%</span> dự toán Trung ương giao
               </p>
             </div>
 
             <!-- KPI 3 -->
             <div class="lg:px-7">
-              <p class="text-xs font-medium text-muted mb-1.5">Tỷ trọng đóng góp cả nước</p>
-              <div class="font-mono text-3xl sm:text-4xl font-semibold text-lapis tabular-nums">
+              <p class="text-xs font-medium text-white/90 mb-1.5">Tỷ trọng đóng góp cả nước</p>
+              <div class="font-mono text-3xl sm:text-4xl font-bold text-[#FFB84D] tabular-nums">
                 <span class="count-up" data-target="32.8" data-decimals="1" data-suffix="%">32,8%</span>
               </div>
-              <p class="text-xs text-graphite mt-2 leading-relaxed">
-                Tổng thu cả nước khoảng <span class="font-semibold tabular-nums">3.047.000</span> tỷ đồng
+              <p class="text-xs text-white/85 mt-2 leading-relaxed">
+                Tổng thu cả nước khoảng <span class="font-semibold text-white tabular-nums">3.047.000</span> tỷ đồng
               </p>
             </div>
 
             <!-- KPI 4 -->
             <div class="lg:pl-7">
-              <p class="text-xs font-medium text-muted mb-1.5">Mục tiêu tăng tốc năm 2027</p>
-              <div class="font-mono text-3xl sm:text-4xl font-semibold text-forest tabular-nums">
+              <p class="text-xs font-medium text-white/90 mb-1.5">Mục tiêu tăng tốc năm 2027</p>
+              <div class="font-mono text-3xl sm:text-4xl font-bold text-[#FFE066] tabular-nums">
                 <span class="count-up" data-target="27" data-decimals="0">27</span>
-                <span class="text-lg font-sans font-semibold text-ink ml-1">chỉ tiêu</span>
+                <span class="text-lg font-sans font-semibold text-white ml-1">chỉ tiêu</span>
               </div>
-              <p class="text-xs text-graphite mt-2 leading-relaxed">
-                GRDP tăng trên <span class="font-semibold tabular-nums">10,4%</span> · Đặt chất lượng lên hàng đầu
+              <p class="text-xs text-white/85 mt-2 leading-relaxed">
+                GRDP tăng trên <span class="font-semibold text-[#FFB84D] tabular-nums">10,4%</span> · Đặt chất lượng lên hàng đầu
               </p>
             </div>
           </div>
@@ -694,13 +697,13 @@
 
           <figure class="reveal-block mt-10">
             <div
-              class="relative w-screen left-1/2 -translate-x-1/2 h-[320px] sm:h-[460px] lg:h-[580px] overflow-hidden border-y border-hairline media-fallback-urban"
+              class="relative w-screen left-1/2 -translate-x-1/2 overflow-hidden border-y border-hairline media-fallback-urban"
             >
               <img
                 src="/assets/aistudio/TPHCM_5_90668137.jpg"
                 alt="Toàn cảnh không gian đô thị hiện đại, tuyến đường sắt đô thị và trục phát triển tại TPHCM"
                 referrerpolicy="no-referrer"
-                class="w-full h-full object-cover"
+                class="w-full h-auto block"
                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
               />
               <div
@@ -1125,7 +1128,7 @@
           </div>
 
           <!-- Quote 2 -->
-          <blockquote class="reveal-block py-8 mb-14 max-w-4xl mx-auto text-center">
+          <blockquote class="reveal-block py-8 mb-8 max-w-4xl mx-auto text-center">
             <p class="font-serif italic text-xl sm:text-2xl text-ink leading-relaxed">
               “Năm 2027 phải là năm tăng tốc, chuyển biến quyết liệt, không còn thời gian thử nghiệm.
               Các cấp, các ngành, các địa phương thay đổi cách đặt vấn đề, không dừng ở câu hỏi “có làm
@@ -1135,6 +1138,22 @@
               Trích phát biểu của <span class="text-ink font-semibold">Bí thư Thành ủy TPHCM Trần Lưu Quang</span>
             </footer>
           </blockquote>
+
+          <!-- Aerial Photo of Kênh Nhiêu Lộc - Thị Nghè & HCMC Skyline -->
+          <figure class="reveal-block mb-14">
+            <div class="relative w-full overflow-hidden rounded-lg border border-hairline media-fallback-urban">
+              <img
+                src="/assets/aistudio/Ke_nh_Nhie_u_Lo__c_-_Thi__Nghe__da_i_ga__n_10_km__cha_y_qua_ca_c_Qua__n_1__3__Bi_nh_Tha_nh__Phu__Nhua__n__Ta_n_Bi_nh___o___ra_so_ng_Sa_i_Go_n_-_a_nh_Hoa_ng_Trie__u2_7ba9d2cc.jpg"
+                alt="Toàn cảnh kênh Nhiêu Lộc - Thị Nghè uốn lượn giữa không gian đô thị xanh của TPHCM"
+                referrerpolicy="no-referrer"
+                class="w-full h-auto block"
+                onerror="this.style.display='none';"
+              />
+            </div>
+            <figcaption class="text-xs font-serif italic text-muted mt-2.5 text-right">
+              Ảnh: HOÀNG TRIỀU
+            </figcaption>
+          </figure>
 
           <!-- =============================================================== -->
           <!-- 27 CHỈ TIÊU CHỦ YẾU (INTERACTIVE FILTER + SEARCH + ALL 27 VERBATIM) -->
